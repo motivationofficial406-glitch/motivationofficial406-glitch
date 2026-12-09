@@ -1,79 +1,77 @@
-<!-- Profile README | motivationofficial406-glitch -->
+<!-- Data Science focused GitHub profile README -->
 
 <div align="center">
 
-# Hey there, I'm Aditya Naik 👋
+# Hi, I'm Aditya Naik 👋
 
-### Python Developer • Django Enthusiast • Aspiring Software Engineer
+### Aspiring Data Scientist | Python • Data Analysis • Machine Learning
 
-Building useful applications, learning by doing, and turning ideas into code.
+Turning data into insights and ideas into meaningful analysis.
 
 <a href="https://github.com/motivationofficial406-glitch">
-  <img src="https://img.shields.io/badge/GitHub-Follow_My_Journey-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
+  <img src="https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
 </a>
 <a href="https://github.com/motivationofficial406-glitch?tab=repositories">
-  <img src="https://img.shields.io/badge/Projects-Explore_Repositories-2ea44f?style=for-the-badge&logo=github" alt="Explore repositories" />
+  <img src="https://img.shields.io/badge/Repositories-View_Collection-2ea44f?style=for-the-badge&logo=github" alt="Repositories" />
 </a>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 🧠 About Me
 
-- 🐍 I work with **Python** and explore **Django** for web development.
-- 🧩 I enjoy building practical projects that solve everyday problems.
-- 🌱 Continuously learning backend development, databases, and clean application design.
-- 🤖 Exploring AI integrations and intelligent features in web applications.
-- 🎯 My goal: become a stronger developer by building, shipping, and improving real projects.
+- 📊 Focused on **Data Science, data analysis, and machine learning**
+- 🐍 Using Python to explore, clean, analyze, and understand data
+- 🔎 Interested in finding patterns and communicating insights clearly
+- 📈 Learning statistical thinking, data visualization, and predictive modeling
+- 🌱 Building my skills one concept and one dataset at a time
 
-## ⚡ Tech I Use & Explore
+## 🧰 Data Science Toolkit
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,html,css,js,git,github,mysql,postgres&perline=5" alt="Python, Django, web and database tools" />
+  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,git,github&perline=5" alt="Python, SQL, Git and GitHub" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/REST_APIs-005571?style=flat-square" alt="REST APIs" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" alt="Seaborn" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL" />
 </p>
 
-## 🚀 Featured Work
+## 🔬 What I'm Exploring
 
-### 📚 Library Management System
-A web application project focused on organizing library operations and managing book-related workflows.
+- **Data Wrangling** — cleaning, transforming, and preparing datasets
+- **Exploratory Data Analysis (EDA)** — uncovering trends, relationships, and anomalies
+- **Data Visualization** — presenting findings through clear charts and graphs
+- **Statistics** — developing a strong foundation for data-driven reasoning
+- **Machine Learning** — learning model building, evaluation, and predictive techniques
 
-### 💬 AI & NLP Projects
-Experimenting with language-model APIs and sentiment analysis to build interactive, intelligent applications.
-
-### 🌐 Django Applications
-Developing backend-driven websites with Python, templates, database integration, and practical features.
-
-[**Browse all my repositories →**](https://github.com/motivationofficial406-glitch?tab=repositories)
-
-## 📈 GitHub at a Glance
+## 📊 GitHub Insights
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=motivationofficial406-glitch&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" height="165" alt="GitHub profile stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=motivationofficial406-glitch&layout=compact&hide_border=true&theme=tokyonight" height="165" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=motivationofficial406-glitch&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=motivationofficial406-glitch&layout=compact&hide_border=true&theme=tokyonight" height="165" alt="Most used languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=motivationofficial406-glitch&hide_border=true&theme=tokyonight" alt="GitHub contribution streak" />
 </p>
 
-## 🌟 My Developer Mindset
+## 🎯 My Focus
 
 <p align="center">
 
-**Learn something. Build something. Make it better.**
+**Understand the data. Discover the story. Share the insight.**
 
 </p>
 
 <div align="center">
 
-Thanks for stopping by! ⭐
+Thanks for visiting my profile! 🌱
 
 </div>
