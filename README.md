@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Hey there, I'm Waris Ali 👋
+# Hey there, I'm Aditya Naik 👋
 
 ### Python Developer • Django Enthusiast • Aspiring Software Engineer
 
